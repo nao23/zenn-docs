@@ -1,7 +1,7 @@
 ---
 title: microsandbox の microVM 上で Claude Code を動かす
 type: tech
-topics: ["microsandbox", "claudecode", "sandbox", "microvm", "security"]
+topics: ["microsandbox", "claudecode", "sandbox", "microvm", "security", "cli"]
 emoji: 📦
 published: true
 ---
